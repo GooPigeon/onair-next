@@ -1,0 +1,40 @@
+PASS Chinese title and original fallback
+PASS Collection status mapping
+PASS Atomic save / reload / backup
+PASS Corrupt primary recovers backup and preserves evidence
+PASS Corrupt primary without backup preserved
+PASS Unsupported schema rejected
+PASS Duplicate IDs rejected
+PASS Out of range rating rejected
+PASS Null collections rejected
+PASS Null title rejected
+PASS Invalid episode enum rejected
+PASS Import retains newer local edits
+PASS Newer import stages episode changes locally
+PASS Mark through respects episode kind and fractional sort
+PASS HTTPS URL accepted
+PASS Unsafe URI rejected: http
+PASS Unsafe URI rejected: javascript
+PASS Unsafe URI rejected: file
+PASS Unsafe URI rejected: https
+PASS Unsafe URI rejected: not a url
+PASS Remote pull protects dirty local entry
+PASS Remote pull imports private/rating metadata
+PASS Auth absent fails before request
+PASS Malformed token is rejected without echoing secret
+PASS Null paged API data is reported safely
+PASS Null calendar groups are reported safely
+PASS Progress excludes opening and special episodes
+PASS Public requests never contain bearer
+PASS Search encodes keyword and selected type safely
+PASS Episodes paginate and sort
+PASS HTTP 401 / 429 errors redact response
+PASS Cancellation propagates
+PASS Collection push uses POST and preserves privacy
+PASS Episode push batches 100 IDs
+PASS Partial sync failure retains unsent episode changes
+PASS Successful sync checkpoints final state
+PASS LIVE public calendar
+PASS LIVE subject and episodes
+PASS LIVE search
+RESULT 39 passed; 0 failed
